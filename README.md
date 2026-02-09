@@ -1,5 +1,43 @@
 # NestFlow - Architecture & Design Document
 
+## Live Demo
+
+**Web Application:** [https://nest-flow.vercel.app](https://nest-flow.vercel.app)
+
+The live demo showcases the core features of NestFlow including:
+- Interactive childcare management dashboard
+- Kanban-style attendance tracking
+- Activity logging with photos and stories
+- Real-time parent engagement feed
+- Billing and invoice management
+
+## Quick Start
+
+### Local Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+```
+
+The application will be available at `http://localhost:3000`
+
+### Deployment
+
+This application is configured for automatic deployment to Vercel:
+- Push to `main` branch triggers automatic deployment
+- Pull requests create preview deployments
+- Uses Vite build system with optimized production output
+
 ## 1. Product Vision & Personas
 **NestFlow** creates a "Soft Software" experience, moving away from corporate stiffness to a nurturing, playful digital environment.
 - **Visual Vibe:** Organic shapes, "Doodle" aesthetics, and pastel tones (Sky Blue/Playful Pink).
